@@ -1,0 +1,48 @@
+{
+  "name": "finsights",
+  "version": "1.0.0",
+  "description": "Financial insights platform — Xero connection and raw data sync",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "type-check": "tsc --noEmit",
+    "db:generate": "supabase gen types typescript --linked > src/types/supabase.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.6.1",
+    "@supabase/supabase-js": "^2.49.4",
+    "@untitledui/icons": "^0.0.22",
+    "next": "^14.2.29",
+    "next-themes": "^0.4.6",
+    "react": "^18.3.1",
+    "react-aria-components": "^1.8.0",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss-animate": "^1.0.7",
+    "tailwindcss-react-aria-components": "^2.2.0",
+    "xero-node": "^9.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.19.8",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^14.2.29",
+    "jest": "^29.7.0",
+    "jest-environment-node": "^29.7.0",
+    "postcss": "^8.5.5",
+    "tailwindcss": "^4.1.11",
+    "ts-jest": "^29.4.12",
+    "typescript": "^5.8.3"
+  }
+}
